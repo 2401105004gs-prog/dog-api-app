@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>犬画像表示アプリ</title>
+<style>
+body{
+    text-align:center;
+    font-family:sans-serif;
+    margin-top:30px;
+}
+
+img{
+    width:400px;
+    border-radius:10px;
+}
+
+button{
+    padding:10px 20px;
+    font-size:16px;
+}
+</style>
+</head>
+<body>
+
+<h1>ランダム犬画像表示アプリ</h1>
+
+<img src="<%= image %>" alt="dog">
+
+<br><br>
+
+<form action="/" method="get">
+<button type="submit">別の犬を見る</button>
+</form>
+
+</body>
+</html>
